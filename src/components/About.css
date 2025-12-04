@@ -1,0 +1,270 @@
+.about-page {
+  animation: fadeIn 0.5s ease;
+}
+
+.about-content {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.profile-section {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  padding-bottom: 2rem;
+  border-bottom: 2px solid #ffe4e9;
+}
+
+.profile-image {
+  position: relative;
+  width: 180px;
+  height: 180px;
+}
+
+.image-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(255, 105, 180, 0.3);
+  border: 5px solid white;
+}
+
+.profile-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 30%; /* Adjust to show Barbie's face better */
+  transition: transform 0.3s ease;
+}
+
+.profile-photo:hover {
+  transform: scale(1.05);
+}
+
+.profile-status {
+  position: absolute;
+  bottom: 15px;
+  right: 15px;
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  border: 3px solid white;
+  z-index: 10;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.2);
+}
+
+.profile-status.online {
+  background-color: #ff69b4;
+  box-shadow: 0 0 10px rgba(255, 105, 180, 0.5);
+}
+
+.profile-info h3 {
+  font-size: 2.2rem;
+  color: #2c3e50;
+  margin-bottom: 0.5rem;
+}
+
+.profile-title {
+  color: #4a5568;
+  font-size: 1.3rem;
+  margin-bottom: 1.5rem;
+  font-weight: 500;
+}
+
+.social-links {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.social-icon {
+  width: 45px;
+  height: 45px;
+  background: #ffe4e9;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 1.3rem;
+  color: #ff69b4;
+  border: 2px solid #ffc0cb;
+}
+
+.social-icon:hover {
+  background: #ff69b4;
+  color: white;
+  transform: scale(1.1);
+  border-color: #ff69b4;
+  box-shadow: 0 4px 12px rgba(255, 105, 180, 0.3);
+}
+
+.about-text h4 {
+  color: #2c3e50;
+  margin: 1.5rem 0 1rem;
+  font-size: 1.4rem;
+  position: relative;
+  padding-left: 1.2rem;
+}
+
+.about-text h4::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 6px;
+  height: 24px;
+  background: #ff69b4;
+  border-radius: 3px;
+}
+
+.about-text p {
+  color: #4a5568;
+  line-height: 1.8;
+  margin-bottom: 1.2rem;
+  font-size: 1.05rem;
+}
+
+.achievements-list {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0;
+}
+
+.achievements-list li {
+  padding: 0.6rem 0;
+  padding-left: 2.2rem;
+  position: relative;
+  color: #4a5568;
+  font-size: 1.05rem;
+  margin-bottom: 0.5rem;
+}
+
+.achievements-list li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: #ff69b4;
+  font-weight: bold;
+  font-size: 1.2rem;
+  width: 24px;
+  height: 24px;
+  background: #ffe4e9;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.skills-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin: 1.2rem 0;
+}
+
+.skill-tag {
+  background: linear-gradient(135deg, #ffe4e9, #ffc0cb);
+  color: #c71585;
+  padding: 0.6rem 1.3rem;
+  border-radius: 20px;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  border: 1px solid #ffb6c1;
+}
+
+.skill-tag:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(255, 105, 180, 0.2);
+  background: linear-gradient(135deg, #ffc0cb, #ffb6c1);
+  border-color: #ff69b4;
+}
+
+.pink-tag {
+  background: linear-gradient(135deg, #ff69b4, #ff1493) !important;
+  color: white !important;
+  border: 1px solid #ff1493 !important;
+}
+
+.pink-tag:hover {
+  background: linear-gradient(135deg, #ff1493, #c71585) !important;
+  box-shadow: 0 6px 12px rgba(255, 20, 147, 0.3) !important;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes photoFadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@media (max-width: 768px) {
+  .profile-section {
+    flex-direction: column;
+    text-align: center;
+    gap: 1.5rem;
+  }
+  
+  .profile-image {
+    width: 160px;
+    height: 160px;
+  }
+  
+  .profile-info h3 {
+    font-size: 1.8rem;
+  }
+  
+  .social-links {
+    justify-content: center;
+  }
+  
+  .social-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .profile-image {
+    width: 140px;
+    height: 140px;
+  }
+  
+  .profile-info h3 {
+    font-size: 1.6rem;
+  }
+  
+  .profile-title {
+    font-size: 1.1rem;
+  }
+  
+  .about-text h4 {
+    font-size: 1.2rem;
+  }
+  
+  .about-text p {
+    font-size: 1rem;
+  }
+}
